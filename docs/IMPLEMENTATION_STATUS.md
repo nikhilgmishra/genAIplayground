@@ -154,6 +154,22 @@ remain BLOCKED (PRQ-022, PRQ-037).
 ### Requirements traceability (`docs/requirements/`)
 *To be completed by coordinator after integration test run.*
 
+### Autonomous marketing organization (`marketing/`, `docs/marketing/`)
+
+A separate slice from the voice platform ([ADR-0017](adr/ADR-0017-autonomous-marketing-organization.md)).
+Evidence and its limits: [`marketing/EVIDENCE.md`](marketing/EVIDENCE.md).
+
+| Item | Status | Evidence |
+|---|---|---|
+| Tool gateway, compliance rules, claims register, budget ledger, approval queue, audit chain | IMPLEMENTED_OFFLINE; rules and claims are unreviewed engineering drafts (MKT-PRQ-03, MKT-PRQ-04) | `pnpm --filter @vsp/marketing test` (98 tests passed, 2026-12-06) |
+| Stop conditions, monitor, organization halt, supervisor and operator directives | IMPLEMENTED_OFFLINE | Same; `marketing/src/org/organization.test.ts`, `marketing/src/monitor/monitor.test.ts` |
+| Simulated market, simulated operator (LOCAL FIXTURES, SYNTHETIC) | IMPLEMENTED_OFFLINE; refused outside `local` and `ci` | Same |
+| Acceptance invariants MKT-INV-01..06 | IMPLEMENTED_OFFLINE: 0 violations in 30 benchmark runs; the checker is shown to detect tampering | [`evidence/marketing/bench.md`](../evidence/marketing/bench.md), `marketing/src/bench/invariants.test.ts` |
+| Marketing-Bench with scripted personas | IMPLEMENTED_OFFLINE | `pnpm --filter @vsp/marketing bench` |
+| Model-backed driver (Claude, Messages API tool loop) | Loop IMPLEMENTED_OFFLINE against a scripted API stand-in; **NOT_RUN** against a live model (MKT-PRQ-10, MKT-PRQ-11) | `marketing/src/agents/claude-marketer.test.ts` |
+| Real ad, email, publishing and partner channels; real approvers; durable audit sink | BLOCKED (MKT-PRQ-01..15, [`marketing/PREREQUISITES.md`](marketing/PREREQUISITES.md)) | None |
+| Operator console for marketing | Not started | None |
+
 ### Discovery and governance documentation pack (`docs/`, `scripts/capacity_model.py`, `platform/test/docs`)
 
 | Item | Status | Evidence |
@@ -209,6 +225,7 @@ bash scripts/fetch-tools.sh           # pinned OPA and Terraform into .tools
 pnpm typecheck && pnpm lint && pnpm test
 cd platform && npx vitest run test/docs   # documentation pack data checks
 python3 scripts/capacity_model.py         # illustrative capacity model (exit 0 = figures reproduced)
+pnpm marketing:bench                      # marketing organization benchmark (LOCAL FIXTURE; writes evidence/marketing/)
 node docs/tools/render-prerequisites.mjs  # regenerate docs/PREREQUISITES.md after editing docs/prerequisites.yaml
 ```
 

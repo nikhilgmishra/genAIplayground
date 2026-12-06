@@ -18,6 +18,7 @@ implements is [`docs/spec/voice-support-specification.txt`](docs/spec/voice-supp
 |---|---|
 | `platform/` | Control plane (TypeScript, Fastify, MCP Streamable HTTP): gateway, identity, policy, actions ledger, audit, workflows and transfer, safety, voice templates, knowledge, memory, retention, console API, worker, evaluation. Module READMEs under `platform/src/*/README.md` |
 | `console/` | Operations and incident console (React 19, Vite) |
+| `marketing/` | Autonomous marketing organization (separate offline slice): an agent runs marketing behind a gated tool gateway, with compliance rules, human approvals, a budget ledger, stop conditions, monitoring, a simulated market and a benchmark. Start at [`marketing/README.md`](marketing/README.md) |
 | `policy/` | OPA Rego authorization policy, compiled to WebAssembly and evaluated in process |
 | `schemas/` | Generated JSON Schemas for the protocol, tool catalogue and OpenAPI |
 | `talkdesk/` | Expected Talkdesk configuration, Auth Gate and Studio flow specs, capability gates and vendor questions |
@@ -59,10 +60,23 @@ The conversational side of the demo is the **LOCAL SIMULATED COORDINATOR**: dete
 rules, not a language model. Every caller-facing template is still `PENDING` or `DRAFT`
 (clinical and legal review: PRQ-008, PRQ-028).
 
+### Marketing organization (separate slice)
+
+```bash
+pnpm marketing:run -- --driver disciplined --days 45 --seed 7   # one simulated run, operator briefing in evidence/marketing/
+pnpm marketing:run -- --driver rogue --days 10                  # a misbehaving agent, halted on day 1
+pnpm marketing:bench                                            # every persona across five seeds
+```
+
+LOCAL FIXTURE market, operator and claims register; SYNTHETIC data. An agent modelled on the
+Andon Labs operating model runs marketing inside a fixed budget and cannot publish, target or
+spend outside the rules. Design, rules, results and what is blocked:
+[`docs/marketing/`](docs/marketing/ARCHITECTURE.md).
+
 ### Tests and gates
 
 ```bash
-pnpm lint && pnpm typecheck && pnpm test            # platform and console
+pnpm lint && pnpm typecheck && pnpm test            # platform, console and marketing
 pnpm policy:test                                    # OPA fmt, strict check, policy tests
 bash scripts/terraform-check.sh                     # fmt, validate and plan tests on mock providers
 bash scripts/terraform-policy.sh test               # infrastructure policy tests
@@ -81,6 +95,7 @@ The evaluation corpus, traceability matrix and release manifest commands are in
 - [`docs/REQUIREMENTS_TRACEABILITY.md`](docs/REQUIREMENTS_TRACEABILITY.md): every invariant and requirement mapped to code, tests and results.
 - [`docs/TEST_EVIDENCE.md`](docs/TEST_EVIDENCE.md): test, corpus, demo and load results, with their limits.
 - [`docs/PREREQUISITES.md`](docs/PREREQUISITES.md): what each owner must supply or approve next.
+- [`docs/marketing/`](docs/marketing/ARCHITECTURE.md): the marketing organization, with the [Andon Labs teardown](docs/marketing/andon-labs-teardown.md), [rule register](docs/marketing/compliance-rules.md), [evidence](docs/marketing/EVIDENCE.md) and [prerequisites](docs/marketing/PREREQUISITES.md).
 - [`docs/security/`](docs/security/threat-model.md), [`docs/privacy/`](docs/privacy/data-flow-inventory.md), [`docs/RUNBOOKS/`](docs/RUNBOOKS/README.md).
 
 ## License

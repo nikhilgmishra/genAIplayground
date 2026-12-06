@@ -24,6 +24,7 @@ several engineers in parallel; per-module status lives in
 | `platform/migrations/` | Ordered SQL migrations (module-numbered) with row-level security |
 | `platform/config/` | Environment configuration files (`local`, `ci`, `sandbox`, `staging`, `production`) |
 | `console/` | React + TypeScript operations console (`@vsp/console`) |
+| `marketing/` | Autonomous marketing organization, offline slice (`@vsp/marketing`): protocol, charter, compliance, gateway, ledger, approvals, audit, monitor, org, agents, market, bench, report, cli. Added 2026-12-06 |
 | `schemas/protocol/` | JSON Schemas generated from the protocol zod schemas |
 | `policy/` | OPA Rego bundle and golden decision tests (policy module) |
 | `infra/terraform/` | Terraform modules and per-environment stacks (`sandbox`, `staging`, `production`, `production-dr`); plan only |
@@ -76,6 +77,21 @@ Exact versions from `platform/package.json` and `console/package.json`; licences
 | `yaml` | 2.9.1 | ISC | YAML parsing |
 | `zod` | 4.6.7 | MIT | Strict protocol schemas |
 
+### Marketing (`@vsp/marketing`, licence MIT)
+
+Recorded 2026-12-06 from `pnpm --filter @vsp/marketing licenses list --prod`.
+
+| Package | Version | Licence | Purpose |
+|---|---|---|---|
+| `@anthropic-ai/sdk` | 1.17.0 | Apache-2.0 | Claude Messages API client, loaded only by the model-backed agent driver ([ADR-0017](adr/ADR-0017-autonomous-marketing-organization.md)) |
+| `zod` | 4.6.7 | MIT | Strict tool, charter and directive schemas |
+
+Transitive production dependencies of the SDK: `@opentelemetry/api` (Apache-2.0), `@babel/runtime`,
+`@stablelib/base64`, `json-schema-to-ts`, `standardwebhooks`, `ts-algebra` (all MIT) and
+`fast-sha256` (Unlicense, a public-domain dedication; recorded for legal review with the entries
+below). Development dependencies are the same pinned versions the platform uses. The licence
+summary table below predates this package and has not been recomputed.
+
 ### Console (`@vsp/console`, licence MIT)
 
 | Package | Version | Licence |
@@ -92,6 +108,11 @@ dev dependencies: `@eslint/js` 10.0.1, `@types/node` 22.20.5, `@types/pg` 8.23.1
 `typescript-eslint` 8.71.2, `vitest` 4.1.12, `@testing-library/jest-dom` 6.9.1,
 `@testing-library/react` 16.3.3, `@testing-library/user-event` 14.6.8, `@types/react` /
 `@types/react-dom` 19.3.0, `@vitejs/plugin-react` 6.1.2, `axe-core` 4.14.0, `jsdom` 30.1.3, `vite` 8.3.2.
+
+**Override (2026-12-06):** root `package.json` pins transitive `cross-spawn` 7.0.x to 7.1.2 (MIT,
+pulled in by `eslint`) because advisory GHSA-ghv9-86vm-4v8m, rated critical, made the blocking
+`pnpm audit --audit-level=critical` gate fail. Remove the override once `eslint` depends on a
+patched release.
 
 ### Licence summary (`pnpm licenses list --json`)
 

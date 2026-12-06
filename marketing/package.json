@@ -1,0 +1,31 @@
+{
+  "name": "@vsp/marketing",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Autonomous marketing organization (offline slice): agent drivers behind a gated tool gateway, human approvals, budget ledger, compliance rules, simulated market and benchmark",
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint src",
+    "test": "vitest run",
+    "run:org": "tsx src/cli/run.ts",
+    "bench": "tsx src/cli/bench.ts",
+    "rules:gen": "tsx src/cli/rules-doc.ts",
+    "rules:check": "tsx src/cli/rules-doc.ts --check"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.17.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "22.20.5",
+    "eslint": "10.13.0",
+    "globals": "17.13.0",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.71.2",
+    "vitest": "4.1.12"
+  }
+}
