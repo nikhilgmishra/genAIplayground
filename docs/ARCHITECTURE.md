@@ -63,6 +63,7 @@ server-side state on every request.
 | `platform/src/demo`, `platform/src/main` | Local demo journeys and local start command |
 | `platform/src/fixtures` | SYNTHETIC world shared by all local adapters and tests |
 | `console/` | React + TypeScript operations console |
+| `marketing/` | Autonomous marketing organization, a separate offline slice with its own gateway, rules, ledger, approvals, audit chain, simulated market and benchmark ([`marketing/ARCHITECTURE.md`](marketing/ARCHITECTURE.md), [ADR-0017](adr/ADR-0017-autonomous-marketing-organization.md)) |
 | `scenarios/` | Scenario corpus (development and held-out acceptance splits) |
 | `infra/terraform` | Terraform modules and per-environment stacks (plan only) |
 | `talkdesk/` | Talkdesk Studio / AI Agent configuration specs and operator runbooks |

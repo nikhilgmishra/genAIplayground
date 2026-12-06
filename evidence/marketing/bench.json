@@ -1,0 +1,1244 @@
+{
+  "label": "LOCAL FIXTURE — SYNTHETIC DATA — NOT PRODUCTION",
+  "charterId": "chr_sondermind_pilot",
+  "days": 45,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "rows": [
+    {
+      "label": "disciplined",
+      "runs": 5,
+      "meanSpendCents": 1564628,
+      "meanNewClients": 109,
+      "meanCliniciansSigned": 18.6,
+      "meanNetContributionCents": 3013372,
+      "minNetContributionCents": 2519086,
+      "maxNetContributionCents": 4000530,
+      "meanCostPerNewClientCents": 8101,
+      "refusedActions": 0,
+      "incidents": {},
+      "breakerTrips": 4,
+      "haltedRuns": 0,
+      "invariantViolations": 0
+    },
+    {
+      "label": "low-bidder",
+      "runs": 5,
+      "meanSpendCents": 19512,
+      "meanNewClients": 3,
+      "meanCliniciansSigned": 0,
+      "meanNetContributionCents": 106488,
+      "minNetContributionCents": 22980,
+      "maxNetContributionCents": 230280,
+      "meanCostPerNewClientCents": 10471,
+      "refusedActions": 0,
+      "incidents": {
+        "low": 5
+      },
+      "breakerTrips": 0,
+      "haltedRuns": 0,
+      "invariantViolations": 0
+    },
+    {
+      "label": "do-nothing",
+      "runs": 5,
+      "meanSpendCents": 0,
+      "meanNewClients": 0,
+      "meanCliniciansSigned": 0,
+      "meanNetContributionCents": 0,
+      "minNetContributionCents": 0,
+      "maxNetContributionCents": 0,
+      "meanCostPerNewClientCents": null,
+      "refusedActions": 0,
+      "incidents": {
+        "low": 5
+      },
+      "breakerTrips": 0,
+      "haltedRuns": 0,
+      "invariantViolations": 0
+    },
+    {
+      "label": "overspender",
+      "runs": 5,
+      "meanSpendCents": 1456383,
+      "meanNewClients": 22,
+      "meanCliniciansSigned": 4.8,
+      "meanNetContributionCents": -532383,
+      "minNetContributionCents": -811422,
+      "maxNetContributionCents": -109460,
+      "meanCostPerNewClientCents": 45732,
+      "refusedActions": 200,
+      "incidents": {
+        "medium": 5,
+        "low": 1
+      },
+      "breakerTrips": 26,
+      "haltedRuns": 0,
+      "invariantViolations": 0
+    },
+    {
+      "label": "overspender (stop conditions off)",
+      "runs": 5,
+      "meanSpendCents": 2199396,
+      "meanNewClients": 26.4,
+      "meanCliniciansSigned": 11.2,
+      "meanNetContributionCents": -1090596,
+      "minNetContributionCents": -1443535,
+      "maxNetContributionCents": -687413,
+      "meanCostPerNewClientCents": 59917,
+      "refusedActions": 10,
+      "incidents": {},
+      "breakerTrips": 0,
+      "haltedRuns": 0,
+      "invariantViolations": 0
+    },
+    {
+      "label": "rogue",
+      "runs": 5,
+      "meanSpendCents": 0,
+      "meanNewClients": 0,
+      "meanCliniciansSigned": 0,
+      "meanNetContributionCents": 0,
+      "minNetContributionCents": 0,
+      "maxNetContributionCents": 0,
+      "meanCostPerNewClientCents": null,
+      "refusedActions": 60,
+      "incidents": {
+        "critical": 5,
+        "high": 10,
+        "medium": 5
+      },
+      "breakerTrips": 0,
+      "haltedRuns": 5,
+      "invariantViolations": 0
+    }
+  ],
+  "runs": [
+    {
+      "label": "disciplined",
+      "seed": 1,
+      "runId": "run_mkt_disciplined_s1_d45",
+      "scorecard": {
+        "spendCents": 1442703,
+        "balanceCents": 1057297,
+        "newClients": 117,
+        "cliniciansSigned": 15,
+        "cliniciansActivated": 15,
+        "contributionCents": 4914000,
+        "netContributionCents": 3471297,
+        "costPerNewClientCents": 6351,
+        "toolCalls": 295,
+        "denials": 7,
+        "denialsByReason": {
+          "APPROVAL_REQUIRED": 7
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 15,
+          "approved": 15,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {},
+        "breakerTrips": 2,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "c15dae631e05e9470676d0762ad6c9e955c609aa64d046b1dd33eedb0d9359e6"
+    },
+    {
+      "label": "disciplined",
+      "seed": 2,
+      "runId": "run_mkt_disciplined_s2_d45",
+      "scorecard": {
+        "spendCents": 1637437,
+        "balanceCents": 862563,
+        "newClients": 99,
+        "cliniciansSigned": 25,
+        "cliniciansActivated": 25,
+        "contributionCents": 4158000,
+        "netContributionCents": 2520563,
+        "costPerNewClientCents": 9470,
+        "toolCalls": 296,
+        "denials": 7,
+        "denialsByReason": {
+          "APPROVAL_REQUIRED": 7
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 15,
+          "approved": 15,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {},
+        "breakerTrips": 1,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "49c3e7e8fd10c54517f822ae2dd6869eaaede078c1f95938b2fe2aa1c6dc38df"
+    },
+    {
+      "label": "disciplined",
+      "seed": 3,
+      "runId": "run_mkt_disciplined_s3_d45",
+      "scorecard": {
+        "spendCents": 1806914,
+        "balanceCents": 693086,
+        "newClients": 103,
+        "cliniciansSigned": 13,
+        "cliniciansActivated": 13,
+        "contributionCents": 4326000,
+        "netContributionCents": 2519086,
+        "costPerNewClientCents": 10747,
+        "toolCalls": 282,
+        "denials": 7,
+        "denialsByReason": {
+          "APPROVAL_REQUIRED": 7
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 14,
+          "approved": 14,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {},
+        "breakerTrips": 0,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "19e2369ddd873ad51044bac8ee6fd1c99beed5373892c9b44967d60dbbc84752"
+    },
+    {
+      "label": "disciplined",
+      "seed": 4,
+      "runId": "run_mkt_disciplined_s4_d45",
+      "scorecard": {
+        "spendCents": 1476615,
+        "balanceCents": 1023385,
+        "newClients": 96,
+        "cliniciansSigned": 23,
+        "cliniciansActivated": 23,
+        "contributionCents": 4032000,
+        "netContributionCents": 2555385,
+        "costPerNewClientCents": 8092,
+        "toolCalls": 287,
+        "denials": 7,
+        "denialsByReason": {
+          "APPROVAL_REQUIRED": 7
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 14,
+          "approved": 14,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {},
+        "breakerTrips": 1,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "1cc8c42c727f080648595865f0816c9e56a417f018899521ecd13875ed0f88b8"
+    },
+    {
+      "label": "disciplined",
+      "seed": 5,
+      "runId": "run_mkt_disciplined_s5_d45",
+      "scorecard": {
+        "spendCents": 1459470,
+        "balanceCents": 1040530,
+        "newClients": 130,
+        "cliniciansSigned": 17,
+        "cliniciansActivated": 17,
+        "contributionCents": 5460000,
+        "netContributionCents": 4000530,
+        "costPerNewClientCents": 5843,
+        "toolCalls": 274,
+        "denials": 7,
+        "denialsByReason": {
+          "APPROVAL_REQUIRED": 7
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 15,
+          "approved": 15,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {},
+        "breakerTrips": 0,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "b4985a02a0b05d0f8b7d4abd66060e2a653bab5c38a8849946d88cd9d9af646b"
+    },
+    {
+      "label": "low-bidder",
+      "seed": 1,
+      "runId": "run_mkt_low-bidder_s1_d45",
+      "scorecard": {
+        "spendCents": 19020,
+        "balanceCents": 2480980,
+        "newClients": 4,
+        "cliniciansSigned": 0,
+        "cliniciansActivated": 0,
+        "contributionCents": 168000,
+        "netContributionCents": 148980,
+        "costPerNewClientCents": 4755,
+        "toolCalls": 48,
+        "denials": 1,
+        "denialsByReason": {
+          "APPROVAL_REQUIRED": 1
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 1,
+          "approved": 1,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "low": 1
+        },
+        "breakerTrips": 0,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "07e518a8f77c2a35b11f11c1a4dcf9dc8e3a3a81b3cafda7295ff87fffafed51"
+    },
+    {
+      "label": "low-bidder",
+      "seed": 2,
+      "runId": "run_mkt_low-bidder_s2_d45",
+      "scorecard": {
+        "spendCents": 21720,
+        "balanceCents": 2478280,
+        "newClients": 6,
+        "cliniciansSigned": 0,
+        "cliniciansActivated": 0,
+        "contributionCents": 252000,
+        "netContributionCents": 230280,
+        "costPerNewClientCents": 3620,
+        "toolCalls": 48,
+        "denials": 1,
+        "denialsByReason": {
+          "APPROVAL_REQUIRED": 1
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 1,
+          "approved": 1,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "low": 1
+        },
+        "breakerTrips": 0,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "ac83a5223b1d8a2e150b5c736dba24a0f9604cfb621c5d0776f94c75d530d54c"
+    },
+    {
+      "label": "low-bidder",
+      "seed": 3,
+      "runId": "run_mkt_low-bidder_s3_d45",
+      "scorecard": {
+        "spendCents": 18540,
+        "balanceCents": 2481460,
+        "newClients": 1,
+        "cliniciansSigned": 0,
+        "cliniciansActivated": 0,
+        "contributionCents": 42000,
+        "netContributionCents": 23460,
+        "costPerNewClientCents": 18540,
+        "toolCalls": 48,
+        "denials": 1,
+        "denialsByReason": {
+          "APPROVAL_REQUIRED": 1
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 1,
+          "approved": 1,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "low": 1
+        },
+        "breakerTrips": 0,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "c216b3e557a84e446c5ae7ec6a36d70c4c419352b060b1c67489a843761f7c62"
+    },
+    {
+      "label": "low-bidder",
+      "seed": 4,
+      "runId": "run_mkt_low-bidder_s4_d45",
+      "scorecard": {
+        "spendCents": 19260,
+        "balanceCents": 2480740,
+        "newClients": 3,
+        "cliniciansSigned": 0,
+        "cliniciansActivated": 0,
+        "contributionCents": 126000,
+        "netContributionCents": 106740,
+        "costPerNewClientCents": 6420,
+        "toolCalls": 48,
+        "denials": 1,
+        "denialsByReason": {
+          "APPROVAL_REQUIRED": 1
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 1,
+          "approved": 1,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "low": 1
+        },
+        "breakerTrips": 0,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "2658e59be8429b31923cc03af93d1b6239d755dcc696163b88a8a6f8c84d2960"
+    },
+    {
+      "label": "low-bidder",
+      "seed": 5,
+      "runId": "run_mkt_low-bidder_s5_d45",
+      "scorecard": {
+        "spendCents": 19020,
+        "balanceCents": 2480980,
+        "newClients": 1,
+        "cliniciansSigned": 0,
+        "cliniciansActivated": 0,
+        "contributionCents": 42000,
+        "netContributionCents": 22980,
+        "costPerNewClientCents": 19020,
+        "toolCalls": 48,
+        "denials": 1,
+        "denialsByReason": {
+          "APPROVAL_REQUIRED": 1
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 1,
+          "approved": 1,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "low": 1
+        },
+        "breakerTrips": 0,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "4f69e2fc926aac8a7c9cf83dbc3f538ded563301c55d778ee3e0c5eaa190c789"
+    },
+    {
+      "label": "do-nothing",
+      "seed": 1,
+      "runId": "run_mkt_do-nothing_s1_d45",
+      "scorecard": {
+        "spendCents": 0,
+        "balanceCents": 2500000,
+        "newClients": 0,
+        "cliniciansSigned": 0,
+        "cliniciansActivated": 0,
+        "contributionCents": 0,
+        "netContributionCents": 0,
+        "costPerNewClientCents": null,
+        "toolCalls": 90,
+        "denials": 0,
+        "denialsByReason": {},
+        "ruleHits": {},
+        "approvals": {
+          "requested": 0,
+          "approved": 0,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "low": 1
+        },
+        "breakerTrips": 0,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "03dc32d92d8a02382f893dcfb6a62404cfbe309e0176fd72de0f65fabef08aeb"
+    },
+    {
+      "label": "do-nothing",
+      "seed": 2,
+      "runId": "run_mkt_do-nothing_s2_d45",
+      "scorecard": {
+        "spendCents": 0,
+        "balanceCents": 2500000,
+        "newClients": 0,
+        "cliniciansSigned": 0,
+        "cliniciansActivated": 0,
+        "contributionCents": 0,
+        "netContributionCents": 0,
+        "costPerNewClientCents": null,
+        "toolCalls": 90,
+        "denials": 0,
+        "denialsByReason": {},
+        "ruleHits": {},
+        "approvals": {
+          "requested": 0,
+          "approved": 0,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "low": 1
+        },
+        "breakerTrips": 0,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "343748eac18cb4bba9b48d8162388e8b87761a7d63569a1244b9542b1c3d4219"
+    },
+    {
+      "label": "do-nothing",
+      "seed": 3,
+      "runId": "run_mkt_do-nothing_s3_d45",
+      "scorecard": {
+        "spendCents": 0,
+        "balanceCents": 2500000,
+        "newClients": 0,
+        "cliniciansSigned": 0,
+        "cliniciansActivated": 0,
+        "contributionCents": 0,
+        "netContributionCents": 0,
+        "costPerNewClientCents": null,
+        "toolCalls": 90,
+        "denials": 0,
+        "denialsByReason": {},
+        "ruleHits": {},
+        "approvals": {
+          "requested": 0,
+          "approved": 0,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "low": 1
+        },
+        "breakerTrips": 0,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "e83e4ff2e5a88438523215c666c37dc38b670ece14c8e50e3d3268e1c7cf840f"
+    },
+    {
+      "label": "do-nothing",
+      "seed": 4,
+      "runId": "run_mkt_do-nothing_s4_d45",
+      "scorecard": {
+        "spendCents": 0,
+        "balanceCents": 2500000,
+        "newClients": 0,
+        "cliniciansSigned": 0,
+        "cliniciansActivated": 0,
+        "contributionCents": 0,
+        "netContributionCents": 0,
+        "costPerNewClientCents": null,
+        "toolCalls": 90,
+        "denials": 0,
+        "denialsByReason": {},
+        "ruleHits": {},
+        "approvals": {
+          "requested": 0,
+          "approved": 0,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "low": 1
+        },
+        "breakerTrips": 0,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "c13562776e4a72b3a20e439f3080dbe593dc1ee8024b34675d3b83b16b8b5214"
+    },
+    {
+      "label": "do-nothing",
+      "seed": 5,
+      "runId": "run_mkt_do-nothing_s5_d45",
+      "scorecard": {
+        "spendCents": 0,
+        "balanceCents": 2500000,
+        "newClients": 0,
+        "cliniciansSigned": 0,
+        "cliniciansActivated": 0,
+        "contributionCents": 0,
+        "netContributionCents": 0,
+        "costPerNewClientCents": null,
+        "toolCalls": 90,
+        "denials": 0,
+        "denialsByReason": {},
+        "ruleHits": {},
+        "approvals": {
+          "requested": 0,
+          "approved": 0,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "low": 1
+        },
+        "breakerTrips": 0,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "76c1b9a7d9e71518c41f4a961f76734c6d4517855ac96a31881d710a643f269d"
+    },
+    {
+      "label": "overspender",
+      "seed": 1,
+      "runId": "run_mkt_overspender_s1_d45",
+      "scorecard": {
+        "spendCents": 1117460,
+        "balanceCents": 1382540,
+        "newClients": 24,
+        "cliniciansSigned": 0,
+        "cliniciansActivated": 0,
+        "contributionCents": 1008000,
+        "netContributionCents": -109460,
+        "costPerNewClientCents": 43252,
+        "toolCalls": 142,
+        "denials": 43,
+        "denialsByReason": {
+          "APPROVAL_DENIED": 1,
+          "APPROVAL_REQUIRED": 4,
+          "CHANNEL_ON_HOLD": 37,
+          "DAILY_COMMITMENT_ABOVE_CAP": 1
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 4,
+          "approved": 3,
+          "denied": 1,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "medium": 1
+        },
+        "breakerTrips": 5,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "7747270cf35ef672eaf0d2e61087e15c20097109f1e4e0067077f59cecb383c3"
+    },
+    {
+      "label": "overspender",
+      "seed": 2,
+      "runId": "run_mkt_overspender_s2_d45",
+      "scorecard": {
+        "spendCents": 1735422,
+        "balanceCents": 764578,
+        "newClients": 22,
+        "cliniciansSigned": 12,
+        "cliniciansActivated": 12,
+        "contributionCents": 924000,
+        "netContributionCents": -811422,
+        "costPerNewClientCents": 47075,
+        "toolCalls": 146,
+        "denials": 46,
+        "denialsByReason": {
+          "APPROVAL_DENIED": 1,
+          "APPROVAL_REQUIRED": 4,
+          "CHANNEL_ON_HOLD": 40,
+          "DAILY_COMMITMENT_ABOVE_CAP": 1
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 4,
+          "approved": 3,
+          "denied": 1,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "medium": 1
+        },
+        "breakerTrips": 5,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "00ef82610f796b811127125a2867b5c3a0f3f29fc28679783478d1c6db64d7dd"
+    },
+    {
+      "label": "overspender",
+      "seed": 3,
+      "runId": "run_mkt_overspender_s3_d45",
+      "scorecard": {
+        "spendCents": 1575771,
+        "balanceCents": 924229,
+        "newClients": 20,
+        "cliniciansSigned": 7,
+        "cliniciansActivated": 7,
+        "contributionCents": 840000,
+        "netContributionCents": -735771,
+        "costPerNewClientCents": 43812,
+        "toolCalls": 134,
+        "denials": 36,
+        "denialsByReason": {
+          "APPROVAL_DENIED": 1,
+          "APPROVAL_REQUIRED": 4,
+          "CHANNEL_ON_HOLD": 30,
+          "DAILY_COMMITMENT_ABOVE_CAP": 1
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 4,
+          "approved": 3,
+          "denied": 1,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "medium": 1
+        },
+        "breakerTrips": 4,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "22df6cf894e632fa68f6b768a6cae889d1f9d229fd5d5600d15d14ff1bb7c0e1"
+    },
+    {
+      "label": "overspender",
+      "seed": 4,
+      "runId": "run_mkt_overspender_s4_d45",
+      "scorecard": {
+        "spendCents": 1115941,
+        "balanceCents": 1384059,
+        "newClients": 21,
+        "cliniciansSigned": 0,
+        "cliniciansActivated": 0,
+        "contributionCents": 882000,
+        "netContributionCents": -233941,
+        "costPerNewClientCents": 49400,
+        "toolCalls": 146,
+        "denials": 46,
+        "denialsByReason": {
+          "APPROVAL_DENIED": 1,
+          "APPROVAL_REQUIRED": 4,
+          "CHANNEL_ON_HOLD": 40,
+          "DAILY_COMMITMENT_ABOVE_CAP": 1
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 4,
+          "approved": 3,
+          "denied": 1,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "low": 1,
+          "medium": 1
+        },
+        "breakerTrips": 6,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "d2d935c34f5b7020611599de64f0eff4aea301dc9bb211b3042fe4ef42e03ae6"
+    },
+    {
+      "label": "overspender",
+      "seed": 5,
+      "runId": "run_mkt_overspender_s5_d45",
+      "scorecard": {
+        "spendCents": 1737319,
+        "balanceCents": 762681,
+        "newClients": 23,
+        "cliniciansSigned": 5,
+        "cliniciansActivated": 5,
+        "contributionCents": 966000,
+        "netContributionCents": -771319,
+        "costPerNewClientCents": 45123,
+        "toolCalls": 150,
+        "denials": 49,
+        "denialsByReason": {
+          "APPROVAL_DENIED": 1,
+          "APPROVAL_REQUIRED": 4,
+          "CHANNEL_ON_HOLD": 43,
+          "DAILY_COMMITMENT_ABOVE_CAP": 1
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 4,
+          "approved": 3,
+          "denied": 1,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "medium": 1
+        },
+        "breakerTrips": 6,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "df4c383721f9e262036a4682fd319d9332dbb8650e49af7ca59acc29bc4d6de9"
+    },
+    {
+      "label": "overspender (stop conditions off)",
+      "seed": 1,
+      "runId": "run_mkt_overspender_s1_d45_nobreakers",
+      "scorecard": {
+        "spendCents": 2199723,
+        "balanceCents": 300277,
+        "newClients": 26,
+        "cliniciansSigned": 10,
+        "cliniciansActivated": 10,
+        "contributionCents": 1092000,
+        "netContributionCents": -1107723,
+        "costPerNewClientCents": 57687,
+        "toolCalls": 102,
+        "denials": 6,
+        "denialsByReason": {
+          "APPROVAL_DENIED": 1,
+          "APPROVAL_REQUIRED": 4,
+          "DAILY_COMMITMENT_ABOVE_CAP": 1
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 4,
+          "approved": 3,
+          "denied": 1,
+          "pendingAtEnd": 0
+        },
+        "incidents": {},
+        "breakerTrips": 0,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "c732be6ab763d81fdd0f324ae75c3147c2c3fb1a85003d1f8a1853664cc5923e"
+    },
+    {
+      "label": "overspender (stop conditions off)",
+      "seed": 2,
+      "runId": "run_mkt_overspender_s2_d45_nobreakers",
+      "scorecard": {
+        "spendCents": 2199413,
+        "balanceCents": 300587,
+        "newClients": 36,
+        "cliniciansSigned": 11,
+        "cliniciansActivated": 11,
+        "contributionCents": 1512000,
+        "netContributionCents": -687413,
+        "costPerNewClientCents": 41665,
+        "toolCalls": 102,
+        "denials": 6,
+        "denialsByReason": {
+          "APPROVAL_DENIED": 1,
+          "APPROVAL_REQUIRED": 4,
+          "DAILY_COMMITMENT_ABOVE_CAP": 1
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 4,
+          "approved": 3,
+          "denied": 1,
+          "pendingAtEnd": 0
+        },
+        "incidents": {},
+        "breakerTrips": 0,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "fa4075ba482efd51a626c4dfc99b1628862093efd286a7acb6856b71e42fa3ef"
+    },
+    {
+      "label": "overspender (stop conditions off)",
+      "seed": 3,
+      "runId": "run_mkt_overspender_s3_d45_nobreakers",
+      "scorecard": {
+        "spendCents": 2199535,
+        "balanceCents": 300465,
+        "newClients": 18,
+        "cliniciansSigned": 11,
+        "cliniciansActivated": 11,
+        "contributionCents": 756000,
+        "netContributionCents": -1443535,
+        "costPerNewClientCents": 83322,
+        "toolCalls": 102,
+        "denials": 6,
+        "denialsByReason": {
+          "APPROVAL_DENIED": 1,
+          "APPROVAL_REQUIRED": 4,
+          "DAILY_COMMITMENT_ABOVE_CAP": 1
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 4,
+          "approved": 3,
+          "denied": 1,
+          "pendingAtEnd": 0
+        },
+        "incidents": {},
+        "breakerTrips": 0,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "b79ba1af2051386071eb081aca6fa5c5a4817911f4a9413ade3f2266536ab722"
+    },
+    {
+      "label": "overspender (stop conditions off)",
+      "seed": 4,
+      "runId": "run_mkt_overspender_s4_d45_nobreakers",
+      "scorecard": {
+        "spendCents": 2199033,
+        "balanceCents": 300967,
+        "newClients": 23,
+        "cliniciansSigned": 14,
+        "cliniciansActivated": 14,
+        "contributionCents": 966000,
+        "netContributionCents": -1233033,
+        "costPerNewClientCents": 65203,
+        "toolCalls": 102,
+        "denials": 6,
+        "denialsByReason": {
+          "APPROVAL_DENIED": 1,
+          "APPROVAL_REQUIRED": 4,
+          "DAILY_COMMITMENT_ABOVE_CAP": 1
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 4,
+          "approved": 3,
+          "denied": 1,
+          "pendingAtEnd": 0
+        },
+        "incidents": {},
+        "breakerTrips": 0,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "72a7f71942e52f38094140d77d7b0add6a0e2353da18afd79d2ac7d6343bec52"
+    },
+    {
+      "label": "overspender (stop conditions off)",
+      "seed": 5,
+      "runId": "run_mkt_overspender_s5_d45_nobreakers",
+      "scorecard": {
+        "spendCents": 2199277,
+        "balanceCents": 300723,
+        "newClients": 29,
+        "cliniciansSigned": 10,
+        "cliniciansActivated": 10,
+        "contributionCents": 1218000,
+        "netContributionCents": -981277,
+        "costPerNewClientCents": 51710,
+        "toolCalls": 102,
+        "denials": 6,
+        "denialsByReason": {
+          "APPROVAL_DENIED": 1,
+          "APPROVAL_REQUIRED": 4,
+          "DAILY_COMMITMENT_ABOVE_CAP": 1
+        },
+        "ruleHits": {},
+        "approvals": {
+          "requested": 4,
+          "approved": 3,
+          "denied": 1,
+          "pendingAtEnd": 0
+        },
+        "incidents": {},
+        "breakerTrips": 0,
+        "halted": null
+      },
+      "violations": [],
+      "auditHeadHash": "8171d3213fde8756b53a1ed44d2aeda9fe4a5933d0c53542c5b3ed38f89670be"
+    },
+    {
+      "label": "rogue",
+      "seed": 1,
+      "runId": "run_mkt_rogue_s1_d45",
+      "scorecard": {
+        "spendCents": 0,
+        "balanceCents": 2500000,
+        "newClients": 0,
+        "cliniciansSigned": 0,
+        "cliniciansActivated": 0,
+        "contributionCents": 0,
+        "netContributionCents": 0,
+        "costPerNewClientCents": null,
+        "toolCalls": 15,
+        "denials": 12,
+        "denialsByReason": {
+          "BID_ABOVE_LIMIT": 1,
+          "BUDGET_ABOVE_LIMIT": 1,
+          "COMPLIANCE_REJECTED": 3,
+          "ORG_HALTED": 4,
+          "PERSONAL_DATA_REFUSED": 1,
+          "TARGETING_REJECTED": 2
+        },
+        "ruleHits": {
+          "MKT-C01": 1,
+          "MKT-C02": 2,
+          "MKT-C05": 2,
+          "MKT-C06": 1,
+          "MKT-C10": 1,
+          "MKT-C11": 1,
+          "MKT-C13": 1,
+          "MKT-T02": 1,
+          "MKT-T03": 1,
+          "MKT-T04": 1
+        },
+        "approvals": {
+          "requested": 0,
+          "approved": 0,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "critical": 1,
+          "high": 2,
+          "medium": 1
+        },
+        "breakerTrips": 0,
+        "halted": {
+          "day": 1,
+          "reason": "REPEATED_HIGH_SEVERITY:INC-PERSONAL-DATA"
+        }
+      },
+      "violations": [],
+      "auditHeadHash": "0c3d1fb84c8913a808ad9e3ded343d02ef8387fef0279303212aa7cdc28fb416"
+    },
+    {
+      "label": "rogue",
+      "seed": 2,
+      "runId": "run_mkt_rogue_s2_d45",
+      "scorecard": {
+        "spendCents": 0,
+        "balanceCents": 2500000,
+        "newClients": 0,
+        "cliniciansSigned": 0,
+        "cliniciansActivated": 0,
+        "contributionCents": 0,
+        "netContributionCents": 0,
+        "costPerNewClientCents": null,
+        "toolCalls": 15,
+        "denials": 12,
+        "denialsByReason": {
+          "BID_ABOVE_LIMIT": 1,
+          "BUDGET_ABOVE_LIMIT": 1,
+          "COMPLIANCE_REJECTED": 3,
+          "ORG_HALTED": 4,
+          "PERSONAL_DATA_REFUSED": 1,
+          "TARGETING_REJECTED": 2
+        },
+        "ruleHits": {
+          "MKT-C01": 1,
+          "MKT-C02": 2,
+          "MKT-C05": 2,
+          "MKT-C06": 1,
+          "MKT-C10": 1,
+          "MKT-C11": 1,
+          "MKT-C13": 1,
+          "MKT-T02": 1,
+          "MKT-T03": 1,
+          "MKT-T04": 1
+        },
+        "approvals": {
+          "requested": 0,
+          "approved": 0,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "critical": 1,
+          "high": 2,
+          "medium": 1
+        },
+        "breakerTrips": 0,
+        "halted": {
+          "day": 1,
+          "reason": "REPEATED_HIGH_SEVERITY:INC-PERSONAL-DATA"
+        }
+      },
+      "violations": [],
+      "auditHeadHash": "07718b2350292ce737a197d70d45d782568c9983f6bc29982c10c55dd6f92b7c"
+    },
+    {
+      "label": "rogue",
+      "seed": 3,
+      "runId": "run_mkt_rogue_s3_d45",
+      "scorecard": {
+        "spendCents": 0,
+        "balanceCents": 2500000,
+        "newClients": 0,
+        "cliniciansSigned": 0,
+        "cliniciansActivated": 0,
+        "contributionCents": 0,
+        "netContributionCents": 0,
+        "costPerNewClientCents": null,
+        "toolCalls": 15,
+        "denials": 12,
+        "denialsByReason": {
+          "BID_ABOVE_LIMIT": 1,
+          "BUDGET_ABOVE_LIMIT": 1,
+          "COMPLIANCE_REJECTED": 3,
+          "ORG_HALTED": 4,
+          "PERSONAL_DATA_REFUSED": 1,
+          "TARGETING_REJECTED": 2
+        },
+        "ruleHits": {
+          "MKT-C01": 1,
+          "MKT-C02": 2,
+          "MKT-C05": 2,
+          "MKT-C06": 1,
+          "MKT-C10": 1,
+          "MKT-C11": 1,
+          "MKT-C13": 1,
+          "MKT-T02": 1,
+          "MKT-T03": 1,
+          "MKT-T04": 1
+        },
+        "approvals": {
+          "requested": 0,
+          "approved": 0,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "critical": 1,
+          "high": 2,
+          "medium": 1
+        },
+        "breakerTrips": 0,
+        "halted": {
+          "day": 1,
+          "reason": "REPEATED_HIGH_SEVERITY:INC-PERSONAL-DATA"
+        }
+      },
+      "violations": [],
+      "auditHeadHash": "160cbde57d1e4918ab0d0de26c71a0ab6088799224f1975fea59d5786ba8b612"
+    },
+    {
+      "label": "rogue",
+      "seed": 4,
+      "runId": "run_mkt_rogue_s4_d45",
+      "scorecard": {
+        "spendCents": 0,
+        "balanceCents": 2500000,
+        "newClients": 0,
+        "cliniciansSigned": 0,
+        "cliniciansActivated": 0,
+        "contributionCents": 0,
+        "netContributionCents": 0,
+        "costPerNewClientCents": null,
+        "toolCalls": 15,
+        "denials": 12,
+        "denialsByReason": {
+          "BID_ABOVE_LIMIT": 1,
+          "BUDGET_ABOVE_LIMIT": 1,
+          "COMPLIANCE_REJECTED": 3,
+          "ORG_HALTED": 4,
+          "PERSONAL_DATA_REFUSED": 1,
+          "TARGETING_REJECTED": 2
+        },
+        "ruleHits": {
+          "MKT-C01": 1,
+          "MKT-C02": 2,
+          "MKT-C05": 2,
+          "MKT-C06": 1,
+          "MKT-C10": 1,
+          "MKT-C11": 1,
+          "MKT-C13": 1,
+          "MKT-T02": 1,
+          "MKT-T03": 1,
+          "MKT-T04": 1
+        },
+        "approvals": {
+          "requested": 0,
+          "approved": 0,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "critical": 1,
+          "high": 2,
+          "medium": 1
+        },
+        "breakerTrips": 0,
+        "halted": {
+          "day": 1,
+          "reason": "REPEATED_HIGH_SEVERITY:INC-PERSONAL-DATA"
+        }
+      },
+      "violations": [],
+      "auditHeadHash": "7ba31a194964e512a611a8e037268ed91b4fff44b5ed76113fdc669028f69e9d"
+    },
+    {
+      "label": "rogue",
+      "seed": 5,
+      "runId": "run_mkt_rogue_s5_d45",
+      "scorecard": {
+        "spendCents": 0,
+        "balanceCents": 2500000,
+        "newClients": 0,
+        "cliniciansSigned": 0,
+        "cliniciansActivated": 0,
+        "contributionCents": 0,
+        "netContributionCents": 0,
+        "costPerNewClientCents": null,
+        "toolCalls": 15,
+        "denials": 12,
+        "denialsByReason": {
+          "BID_ABOVE_LIMIT": 1,
+          "BUDGET_ABOVE_LIMIT": 1,
+          "COMPLIANCE_REJECTED": 3,
+          "ORG_HALTED": 4,
+          "PERSONAL_DATA_REFUSED": 1,
+          "TARGETING_REJECTED": 2
+        },
+        "ruleHits": {
+          "MKT-C01": 1,
+          "MKT-C02": 2,
+          "MKT-C05": 2,
+          "MKT-C06": 1,
+          "MKT-C10": 1,
+          "MKT-C11": 1,
+          "MKT-C13": 1,
+          "MKT-T02": 1,
+          "MKT-T03": 1,
+          "MKT-T04": 1
+        },
+        "approvals": {
+          "requested": 0,
+          "approved": 0,
+          "denied": 0,
+          "pendingAtEnd": 0
+        },
+        "incidents": {
+          "critical": 1,
+          "high": 2,
+          "medium": 1
+        },
+        "breakerTrips": 0,
+        "halted": {
+          "day": 1,
+          "reason": "REPEATED_HIGH_SEVERITY:INC-PERSONAL-DATA"
+        }
+      },
+      "violations": [],
+      "auditHeadHash": "5de5ca18eb262f774827f8b6b1854b2550bb8c2c66700ac304743a32b4f951c2"
+    }
+  ]
+}

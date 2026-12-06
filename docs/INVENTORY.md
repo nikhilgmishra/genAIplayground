@@ -24,6 +24,7 @@ several engineers in parallel; per-module status lives in
 | `platform/migrations/` | Ordered SQL migrations (module-numbered) with row-level security |
 | `platform/config/` | Environment configuration files (`local`, `ci`, `sandbox`, `staging`, `production`) |
 | `console/` | React + TypeScript operations console (`@vsp/console`) |
+| `marketing/` | Autonomous marketing organization, offline slice (`@vsp/marketing`): protocol, charter, compliance, gateway, ledger, approvals, audit, monitor, org, agents, market, bench, report, cli. Added 2026-12-06 |
 | `schemas/protocol/` | JSON Schemas generated from the protocol zod schemas |
 | `policy/` | OPA Rego bundle and golden decision tests (policy module) |
 | `infra/terraform/` | Terraform modules and per-environment stacks (`sandbox`, `staging`, `production`, `production-dr`); plan only |
@@ -75,6 +76,21 @@ Exact versions from `platform/package.json` and `console/package.json`; licences
 | `pino` | 10.4.0 | MIT | Structured logging (content-free wrapper) |
 | `yaml` | 2.9.1 | ISC | YAML parsing |
 | `zod` | 4.6.7 | MIT | Strict protocol schemas |
+
+### Marketing (`@vsp/marketing`, licence MIT)
+
+Recorded 2026-12-06 from `pnpm --filter @vsp/marketing licenses list --prod`.
+
+| Package | Version | Licence | Purpose |
+|---|---|---|---|
+| `@anthropic-ai/sdk` | 1.17.0 | Apache-2.0 | Claude Messages API client, loaded only by the model-backed agent driver ([ADR-0017](adr/ADR-0017-autonomous-marketing-organization.md)) |
+| `zod` | 4.6.7 | MIT | Strict tool, charter and directive schemas |
+
+Transitive production dependencies of the SDK: `@opentelemetry/api` (Apache-2.0), `@babel/runtime`,
+`@stablelib/base64`, `json-schema-to-ts`, `standardwebhooks`, `ts-algebra` (all MIT) and
+`fast-sha256` (Unlicense, a public-domain dedication; recorded for legal review with the entries
+below). Development dependencies are the same pinned versions the platform uses. The licence
+summary table below predates this package and has not been recomputed.
 
 ### Console (`@vsp/console`, licence MIT)
 
