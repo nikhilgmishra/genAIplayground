@@ -109,6 +109,11 @@ dev dependencies: `@eslint/js` 10.0.1, `@types/node` 22.20.5, `@types/pg` 8.23.1
 `@testing-library/react` 16.3.3, `@testing-library/user-event` 14.6.8, `@types/react` /
 `@types/react-dom` 19.3.0, `@vitejs/plugin-react` 6.1.2, `axe-core` 4.14.0, `jsdom` 30.1.3, `vite` 8.3.2.
 
+**Override (2026-12-06):** root `package.json` pins transitive `cross-spawn` 7.0.x to 7.1.2 (MIT,
+pulled in by `eslint`) because advisory GHSA-ghv9-86vm-4v8m, rated critical, made the blocking
+`pnpm audit --audit-level=critical` gate fail. Remove the override once `eslint` depends on a
+patched release.
+
 ### Licence summary (`pnpm licenses list --json`)
 
 | Scope | Packages | Licences |
